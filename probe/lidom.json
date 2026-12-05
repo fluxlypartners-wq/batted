@@ -1,0 +1,869 @@
+{
+ "start": "https://www.lidom.com",
+ "pages": {
+  "https://www.lidom.com": {
+   "calls": [
+    {
+     "url": "https://statsapi.mlb.com/api/v1/seasons?sportId=17&leagueId=131&season=2025,2026,2027",
+     "status": 200,
+     "bytes": 1452,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"seasons\":[{\"seasonId\":\"2025\",\"hasWildcard\":true,\"preSeasonStartDate\":"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/seasons?sportId=17&leagueId=131&season=2025,2026,2027",
+     "status": 200,
+     "bytes": 1452,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"seasons\":[{\"seasonId\":\"2025\",\"hasWildcard\":true,\"preSeasonStartDate\":"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&language=es&startDate=2026-12-03&endDate=2026-12-27",
+     "status": 200,
+     "bytes": 57591,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":43,\"totalEvents\":0,\"totalGames\":43,\"totalGamesInProgress\""
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&season=2026&leagueId=131&gameType=P&sportId=1&limit=10000&offset=0&playerPool=ALL",
+     "status": 200,
+     "bytes": 372,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&season=2026&leagueId=131&gameType=P&sportId=1&limit=10000&offset=0&playerPool=ALL",
+     "status": 200,
+     "bytes": 373,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&language=es&startDate=2026-10-01&endDate=2026-12-05&season=2026",
+     "status": 200,
+     "bytes": 164931,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":118,\"totalEvents\":0,\"totalGames\":118,\"totalGamesInProgres"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&language=es&startDate=2026-12-05&endDate=2027-12-10",
+     "status": 200,
+     "bytes": 53416,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":40,\"totalEvents\":0,\"totalGames\":40,\"totalGamesInProgress\""
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&season=2026&leagueId=131&gameType=P&sportId=1&limit=10000&offset=0&playerPool=QUALIFIED",
+     "status": 200,
+     "bytes": 379,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&season=2026&leagueId=131&gameType=P&sportId=1&limit=10000&offset=0&playerPool=QUALIFIED",
+     "status": 200,
+     "bytes": 378,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&season=2026",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":157,\"totalEvents\":0,\"totalGames\":157,\"totalGamesInProgres"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&season=2026&leagueId=131&gameType=R&sportId=1&limit=10000&offset=0&playerPool=ALL",
+     "status": 200,
+     "bytes": 192419,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&season=2026&leagueId=131&gameType=R&sportId=1&limit=10000&offset=0&playerPool=ALL",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851499/linescore",
+     "status": 200,
+     "bytes": 4066,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"note\":\"One out when winning run scored.\",\"currentInning\":9,\"currentIn"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851499/linescore",
+     "status": 200,
+     "bytes": 4066,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"note\":\"One out when winning run scored.\",\"currentInning\":9,\"currentIn"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851531/linescore",
+     "status": 200,
+     "bytes": 3862,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"currentInning\":9,\"currentInningOrdinal\":\"9th\",\"inningState\":\"Top\",\"in"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851447/linescore",
+     "status": 200,
+     "bytes": 3790,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"currentInning\":9,\"currentInningOrdinal\":\"9th\",\"inningState\":\"Bottom\","
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&season=2026&leagueId=131&gameType=R&sportId=1&limit=10000&offset=0&playerPool=QUALIFIED",
+     "status": 200,
+     "bytes": 11320,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&season=2026&startDate=2026-10-01&endDate=2027-02-10",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":157,\"totalEvents\":0,\"totalGames\":157,\"totalGamesInProgres"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&season=2026&leagueId=131&gameType=R&sportId=1&limit=10000&offset=0&playerPool=QUALIFIED",
+     "status": 200,
+     "bytes": 27099,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851531/linescore",
+     "status": 200,
+     "bytes": 3862,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"currentInning\":9,\"currentInningOrdinal\":\"9th\",\"inningState\":\"Top\",\"in"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&season=2026&startDate=2026-10-01&endDate=2027-02-10",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":157,\"totalEvents\":0,\"totalGames\":157,\"totalGamesInProgres"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851447/linescore",
+     "status": 200,
+     "bytes": 3790,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"currentInning\":9,\"currentInningOrdinal\":\"9th\",\"inningState\":\"Bottom\","
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/standings?leagueId=131&season=2026&standingsTypes=regularSeason&date=2026-12-05",
+     "status": 200,
+     "bytes": 13026,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"records\":[{\"standingsType\":\"regularSeason\",\"league\":{\"id\":131,\"link\":"
+    }
+   ],
+   "rendered_kw": [],
+   "rendered": "Home\nNoticias\nCalendario\nPosiciones\nDraft\nRoster\nLidom Shop\nESTADÍSTICAS\n3\nDIC\nFINAL\n\t\tC\tH\tE\n\tTOR\t10\t12\t3\n\tGIG\t11\t18\t0\nFINAL\n\t\tC\tH\tE\n\tESC\t4\t9\t0\n\tEST\t6\t7\t0\nFINAL\n\t\tC\tH\tE\n\tAGU\t8\t12\t0\n\tLIC\t0\t2\t1\n5\nDIC\n08:21 p. m.\nLIDOM\n0-0\nLBPRC\n0-0\n7\nDIC\n07:00 p. m.\nESC\n20-17\nGIG\n19-18\n07:30 p. m.\nAGU\n16-21\nEST\n22-15\n07:30 p. m.\nTOR\n14-23\nLIC\n20-17\n8\nDIC\n07:30 p. m.\nTOR\n14-23\nAGU\n16-21\n07:30 p. m.\nESC\n20-17\nEST\n22-15\n07:30 p. m.\nGIG\n19-18\nLIC\n20-17\n9\nDIC\n07:00 p. m.\nLIC\n20-17\nGIG\n19-18\n07:15 p. m.\nEST\n22-15\nESC\n20-17\n07:30 p. m.\nAGU\n16-21\nTOR\n14-23\n11\nDIC\n07:00 p. m.\nEST\n22-15\nGIG\n19-18\n07:30 p. m.\nESC\n20-17\nTOR\n14-23\n07:30 p. m.\nAGU\n16-21\nLIC\n20-17\nVIDEO\nJUEGO DE ESTRELLAS 2026\nDOMINICANA Y PUERTO RICO RENUEVAN SU RIVALIDAD EN EL HIRAM BITHORN\n\nCarlos Beltrán será homenajeado antes del encuentro y realizará el lanzamiento de honor\n\nPor Alexander Gómez\nLidom\nVíctor Robles celebra con extravagancia su jonrón ante Jefry Yan\nVIDEO\nParo laboral, Dia 4\nPresidente de EE.UU. deja abierta su participación en las negociaciones de MLB.\nPor Alexander Gómez\nPosiciones\nVer más ›\nEQUIPO\tJ\tG\tP\tPCT\tDIF\n\n37\t22\t15\t.595\t-\n\n37\t20\t17\t.541\t2\n\n37\t20\t17\t.541\t2\n\n37\t19\t18\t.514\t3\n\n37\t16\t21\t.432\t6\n\n37\t14\t23\t.378\t8\nLíderes\nVer más »\nBateo\nPitcheo\nJonathan Guzmán\nLeones del Escogido\n.319\nAVG\nRonny Simon\nToros del Este\n0.948\nOPS\nRonny Simon\nToros del Este\n34\nCA\nNoelvi Marte\nGigantes del Cibao\n7\nHR\nRaimel Tapia\nEstrellas Orientales\n27\nCI\nGilberto Celestino\nToros del Este\n17\nBR\nTigres del Licey\nEstrellas Orientales\nLeones del ",
+   "links": [
+    "https://lidom.com/estadisticas/calendario/",
+    "https://lidom.com/estadisticas/juego/851447?ins=resultado&sec=boxscore",
+    "https://lidom.com/estadisticas/juego/851498?ins=previa&sec=boxscore",
+    "https://lidom.com/estadisticas/juego/851499?ins=resultado&sec=boxscore",
+    "https://lidom.com/estadisticas/juego/851530?ins=previa&sec=boxscore",
+    "https://lidom.com/estadisticas/juego/851531?ins=resultado&sec=boxscore",
+    "https://lidom.com/estadisticas/juego/874113?ins=previa&sec=boxscore",
+    "https://lidom.com/estadisticas/resultados/"
+   ]
+  },
+  "https://lidom.com/estadisticas/calendario/": {
+   "calls": [
+    {
+     "url": "https://lidom.com/estadisticas/index.txt?_rsc=1gedc",
+     "status": 200,
+     "bytes": 14664,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\n9:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/resultados/index.txt?_rsc=1gedc",
+     "status": 200,
+     "bytes": 14340,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/posiciones/index.txt?_rsc=1gedc",
+     "status": 200,
+     "bytes": 14520,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/equipos/index.txt?_rsc=1gedc",
+     "status": 200,
+     "bytes": 29069,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/comparador/index.txt?_rsc=1gedc",
+     "status": 200,
+     "bytes": 14178,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&language=es&season=2025",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":225,\"totalEvents\":0,\"totalGames\":225,\"totalGamesInProgres"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&language=es&season=2026",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":157,\"totalEvents\":0,\"totalGames\":157,\"totalGamesInProgres"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&language=es&season=2026",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":157,\"totalEvents\":0,\"totalGames\":157,\"totalGamesInProgres"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&language=es&season=2027",
+     "status": 200,
+     "bytes": 262,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":0,\"totalEvents\":0,\"totalGames\":0,\"totalGamesInProgress\":0"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&language=es&startDate=2026-12-05&endDate=2026-12-06",
+     "status": 200,
+     "bytes": 1578,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":1,\"totalEvents\":0,\"totalGames\":1,\"totalGamesInProgress\":0"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&language=es&season=2027",
+     "status": 200,
+     "bytes": 262,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":0,\"totalEvents\":0,\"totalGames\":0,\"totalGamesInProgress\":0"
+    },
+    {
+     "url": "https://lidom.com/ultimas-noticias.html",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [],
+     "head": "<!DOCTYPE html>\n<html ⚡ lang=\"es\" transformed=\"self;v=1\" i-amphtml-layout=\"\" i-amphtml-no-boilerplate=\"\" i-amphtml-binding>\r\n    <head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width\"><link rel=\"preconnect\" href=\"https://cdn.a"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=131&language=es&startDate=2026-12-05&endDate=2026-12-06",
+     "status": 200,
+     "bytes": 1578,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":1,\"totalEvents\":0,\"totalGames\":1,\"totalGamesInProgress\":0"
+    }
+   ],
+   "rendered_kw": [],
+   "rendered": "Home\nNoticias\nCalendario\nPosiciones\nDraft\nRoster\nLidom Shop\nESTADÍSTICAS\nÚltimas noticias\nSECCIONES\nNoticias\nEstadísticas\n  Posiciones\n  Resultados\n  Calendario\n  Equipos\n  Comparador\nRoster\nDraft\nVideos\nLidom Shop\nContacto\n\n© Copyright 2026. LIDOM.\n\nEstadio Quisqueya Juan Marichal, Santo Domingo, República Dominicana.\n\nTeléfono: (809) 563-5085\n\nEstadísticas\nPosiciones\nResultados\nCalendario\nEquipos\nComparador\n\nLIDOM\n\nCalendario\nFecha\nEquipo\nTodos los equipos\nÁguilas Cibaeñas\nLeones del Escogido\nEstrellas Orientales\nTigres del Licey\nGigantes del Cibao\nToros del Este\nACTUAL\nSábado 05 DIC\nLID\n(0-0)\n \nSábado 05 DIC\n08:21 PM\n \nLBP\n(0-0)\nHiram Bithorn Stadium\nPrevia »\nPRÓXIMO\nDomingo 06 DIC\nSin partidos programados\n\nLos datos se actualizan automáticamente. Por defecto se muestra el primer día con juegos; puedes navegar con el filtro de fecha.\n\nContacto\n\n© Copyright 2026. LIDOM.\n\nTodos los derechos reservados.\n\nEstadio Quisqueya Juan Marichal, Santo Domingo, República Dominicana.\n\nTeléfono: (809) 563-5085",
+   "links": [
+    "https://lidom.com/estadisticas/calendario/",
+    "https://lidom.com/estadisticas/resultados/"
+   ]
+  },
+  "https://lidom.com/estadisticas/juego/851447?ins=resultado&sec=boxscore": {
+   "calls": [
+    {
+     "url": "https://lidom.com/ultimas-noticias.html",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [],
+     "head": "<!DOCTYPE html>\n<html ⚡ lang=\"es\" transformed=\"self;v=1\" i-amphtml-layout=\"\" i-amphtml-no-boilerplate=\"\" i-amphtml-binding>\r\n    <head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width\"><link rel=\"preconnect\" href=\"https://cdn.a"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851447/linescore",
+     "status": 200,
+     "bytes": 3790,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"currentInning\":9,\"currentInningOrdinal\":\"9th\",\"inningState\":\"Bottom\","
+    },
+    {
+     "url": "https://lidom.com/estadisticas/resultados/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14340,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/posiciones/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14520,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14664,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\n9:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/calendario/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14340,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/equipos/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 29069,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/comparador/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14178,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&gamePk=851447&hydrate=probablePitchers,venue,team&language=es",
+     "status": 200,
+     "bytes": 2844,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":1,\"totalEvents\":0,\"totalGames\":1,\"totalGamesInProgress\":0"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851447/winProbability",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "[{\"result\":{\"type\":\"atBat\",\"event\":\"Flyout\",\"eventType\":\"field_out\",\"description\":\"Luis Liberato flies out to center fielder Yamal Encarnacion.\",\"rbi\":0,\"awayScore\":0,\"homeScore\":0,\"isOut\":true},\"about\":{\"atBatIndex\":0,\"halfInning\":\"top\",\"isTopInning"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1.1/game/851447/feed/live?language=es",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "pitcher",
+      "probable"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"gamePk\":851447,\"link\":\"/api/v1.1/game/851447/feed/live\",\"metaData\":{\""
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851447/playByPlay?language=es",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "lanzador",
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"allPlays\":[{\"result\":{\"type\":\"atBat\",\"event\":\"Elevado de Out\",\"eventT"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851447/boxscore?language=es",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"teams\":{\"away\":{\"team\":{\"allStarStatus\":\"N\",\"id\":667,\"name\":\"Aguilas "
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=P",
+     "status": 200,
+     "bytes": 373,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=P",
+     "status": 200,
+     "bytes": 372,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=W",
+     "status": 200,
+     "bytes": 372,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=L",
+     "status": 200,
+     "bytes": 372,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=W",
+     "status": 200,
+     "bytes": 373,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=R",
+     "status": 200,
+     "bytes": 192419,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=R",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=L",
+     "status": 200,
+     "bytes": 373,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/people?personIds=671213,687627,466988",
+     "status": 200,
+     "bytes": 3085,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"people\":[{\"id\":671213,\"fullName\":\"Triston Casas\",\"link\":\"/api/v1/peop"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/people?personIds=642451,669289,800387,602112,691181,691001,641555,690022,593528,516631,699043,542436,642336,691292,677595",
+     "status": 200,
+     "bytes": 14480,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"people\":[{\"id\":642451,\"fullName\":\"Luis Liberato\",\"link\":\"/api/v1/peop"
+    }
+   ],
+   "rendered_kw": [],
+   "rendered": "Home\nNoticias\nCalendario\nPosiciones\nDraft\nRoster\nLidom Shop\nESTADÍSTICAS\nÚltimas noticias\nSECCIONES\nNoticias\nEstadísticas\n  Posiciones\n  Resultados\n  Calendario\n  Equipos\n  Comparador\nRoster\nDraft\nVideos\nLidom Shop\nContacto\n\n© Copyright 2026. LIDOM.\n\nEstadio Quisqueya Juan Marichal, Santo Domingo, República Dominicana.\n\nTeléfono: (809) 563-5085\n\nEstadísticas\nPosiciones\nResultados\nCalendario\nEquipos\nComparador\n\nLIDOM\n\n|\nRESULTADOS\nLIDOM · TEMPORADA REGULAR\n03 DIC 2026\nAGU\n(16-21)\n8\nFINAL\n0\nLIC\n(20-17)\n\t1\t2\t3\t4\t5\t6\t7\t8\t9\tC\tH\tE\nAGU\t0\t0\t2\t0\t0\t4\t0\t2\t0\t8\t12\t0\nLIC\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t2\t1\nG:\nLuis Pena2-1\nP:\nVladimir Gutierrez2-2\nEstadio Quisqueya Juan Marichal\nBAJA DEL 9° INNING\nGustavo Nunez vs. \nLisalverto Bonilla\nZurdo · 2-2\n1\n2\n3\n4\n5\nRESULTADOGustavo Nunez batea rodado de out, segunda base Robert Moore a primera base Santiago Espinal.\nBox Score\nPlay-by-Play\nGameday\nDescargar\nJugadores destacados\nLuis Pena\nRécord 2-1\nGANADOR\nVladimir Gutierrez\nRécord 2-2\nPERDEDOR\nAguilas Cibaenas\nBateo\nJUGADOR\tVB\tC\tH\tCI\tBB\tP\tPRO\tOBP\tOPS\nLuis LiberatoCF\t5\t0\t2\t1\t0\t2\t.303\t.366\t.733\nSantiago EspinalSS-1B\t5\t0\t1\t2\t0\t1\t.318\t.375\t.920\nLeody TaverasLF\t3\t1\t1\t0\t1\t0\t.311\t.418\t1.018\nFernando PegueroPH-LF\t1\t0\t0\t0\t0\t0\t.333\t.333\t.667\nAderlin Rodríguez1B\t4\t1\t2\t0\t0\t0\t.301\t.376\t.822\nAlfredo ReyesSS\t1\t0\t0\t0\t0\t0\t.000\t.000\t.000\nEmmanuel RodriguezRF\t5\t1\t1\t1\t0\t3\t.250\t.333\t.583\nRobert Moore3B-2B\t4\t0\t0\t0\t0\t0\t.323\t.344\t.892\nJ.C. EscarraC\t2\t3\t1\t0\t1\t1\t.176\t.313\t.609\nAdael Amador2B\t4\t0\t2\t1\t0\t1\t.243\t.360\t.738\nRyan Ritter3B\t0\t0\t",
+   "links": [
+    "https://lidom.com/estadisticas/calendario/",
+    "https://lidom.com/estadisticas/resultados/"
+   ]
+  },
+  "https://lidom.com/estadisticas/juego/851498?ins=previa&sec=boxscore": {
+   "calls": [
+    {
+     "url": "https://lidom.com/ultimas-noticias.html",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [],
+     "head": "<!DOCTYPE html>\n<html ⚡ lang=\"es\" transformed=\"self;v=1\" i-amphtml-layout=\"\" i-amphtml-no-boilerplate=\"\" i-amphtml-binding>\r\n    <head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width\"><link rel=\"preconnect\" href=\"https://cdn.a"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14664,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\n9:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/posiciones/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14520,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/resultados/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14340,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/calendario/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14340,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/equipos/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 29069,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/comparador/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14178,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851498/boxscore?language=es",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"teams\":{\"away\":{\"team\":{\"allStarStatus\":\"N\",\"id\":671,\"name\":\"Leones d"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1.1/game/851498/feed/live?language=es",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "pitcher",
+      "probable"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"gamePk\":851498,\"link\":\"/api/v1.1/game/851498/feed/live\",\"metaData\":{\""
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&gamePk=851498&hydrate=probablePitchers,venue,team&language=es",
+     "status": 200,
+     "bytes": 2812,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":1,\"totalEvents\":0,\"totalGames\":1,\"totalGamesInProgress\":0"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851498/linescore",
+     "status": 200,
+     "bytes": 415,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"scheduledInnings\":9,\"innings\":[],\"teams\":{\"home\":{},\"away\":{}},\"defen"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851498/playByPlay?language=es",
+     "status": 200,
+     "bytes": 231,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"allPlays\":[],\"scoringPlays\":[],\"playsByInning\":[]}"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=R",
+     "status": 200,
+     "bytes": 192419,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=P",
+     "status": 200,
+     "bytes": 372,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=P",
+     "status": 200,
+     "bytes": 373,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=R",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=W",
+     "status": 200,
+     "bytes": 372,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=W",
+     "status": 200,
+     "bytes": 373,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=L",
+     "status": 200,
+     "bytes": 373,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=L",
+     "status": 200,
+     "bytes": 372,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&season=2026&leagueId=131&playerPool=ALL&limit=10000&offset=0",
+     "status": 200,
+     "bytes": 192419,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&season=2026&teamId=671&opponentId=670&sportId=17",
+     "status": 200,
+     "bytes": 4609,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&season=2026&teamId=671&opponentId=670&sportId=17",
+     "status": 200,
+     "bytes": 1918,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?teamId=671&opponentId=670&season=2026&sportId=17",
+     "status": 200,
+     "bytes": 16381,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":11,\"totalEvents\":0,\"totalGames\":11,\"totalGamesInProgress\""
+    }
+   ],
+   "rendered_kw": [
+    "pitcher",
+    "probable"
+   ],
+   "rendered": "Home\nNoticias\nCalendario\nPosiciones\nDraft\nRoster\nLidom Shop\nESTADÍSTICAS\nÚltimas noticias\nSECCIONES\nNoticias\nEstadísticas\n  Posiciones\n  Resultados\n  Calendario\n  Equipos\n  Comparador\nRoster\nDraft\nVideos\nLidom Shop\nContacto\n\n© Copyright 2026. LIDOM.\n\nEstadio Quisqueya Juan Marichal, Santo Domingo, República Dominicana.\n\nTeléfono: (809) 563-5085\n\nEstadísticas\nPosiciones\nResultados\nCalendario\nEquipos\nComparador\n\nLIDOM\n\n|\nCALENDARIO\nLIDOM · TEMPORADA REGULAR\n07 DIC 2026\nESC\n(20-17)\nLunes 07 DIC\n07:00 PM\nGIG\n(19-18)\nEstadio Julian Javier\nProbable pitcher\nVS\nPor anunciar\nInformación del juego\nSerie: Regular Season\nFecha: Lunes 07 DIC\nHora: 07:00 PM\nEstadio: Estadio Julian Javier\nDatos de transmisión · Gigantes del Cibao\nSigue el juego en vivo:\nYouTube: @GigantesCibao\nTelevisión: Canal 8 Telemedios.\nRadio: 97.9 FM Región Este, 101.1 FM Stgo y El Cibao, 89.5 FM SJM, 95.7 FM San Fco. de Macorís y El Cibao, 106.3 FM P. Plata, 106.7 FM San Fco. de Macorís, 102.5 FM Barahona, 98.5 FM El Gran Santo Domingo, 97.1 FM Azua.\nÚltimos 5 enfrentamientos\nGANADOR\tRESULTADO\tFECHA\n\n\t7 - 6\t02/12/2026\n\n\t2 - 6\t21/11/2026\n\n\t0 - 3\t20/11/2026\n\n\t4 - 5\t06/11/2026\n\n\t5 - 1\t04/11/2026\nContacto\n\n© Copyright 2026. LIDOM.\n\nTodos los derechos reservados.\n\nEstadio Quisqueya Juan Marichal, Santo Domingo, República Dominicana.\n\nTeléfono: (809) 563-5085",
+   "links": [
+    "https://lidom.com/estadisticas/calendario/",
+    "https://lidom.com/estadisticas/resultados/"
+   ]
+  },
+  "https://lidom.com/estadisticas/juego/851499?ins=resultado&sec=boxscore": {
+   "calls": [
+    {
+     "url": "https://lidom.com/estadisticas/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14664,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\n9:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/posiciones/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14520,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/equipos/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 29069,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/resultados/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14340,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/calendario/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14340,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851499/linescore",
+     "status": 200,
+     "bytes": 4066,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"note\":\"One out when winning run scored.\",\"currentInning\":9,\"currentIn"
+    },
+    {
+     "url": "https://lidom.com/ultimas-noticias.html",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [],
+     "head": "<!DOCTYPE html>\n<html ⚡ lang=\"es\" transformed=\"self;v=1\" i-amphtml-layout=\"\" i-amphtml-no-boilerplate=\"\" i-amphtml-binding>\r\n    <head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width\"><link rel=\"preconnect\" href=\"https://cdn.a"
+    },
+    {
+     "url": "https://lidom.com/estadisticas/comparador/index.txt?_rsc=ab4ud",
+     "status": 200,
+     "bytes": 14178,
+     "kw": [],
+     "head": "1:\"$Sreact.fragment\"\n2:I[79520,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks/6a7993b07cb97bb3.js\"],\"\"]\na:I[68027,[\"/estadisticas/_next/static/chunks/86e65dcf04d350b4.js\",\"/estadisticas/_next/static/chunks"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851499/boxscore?language=es",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"teams\":{\"away\":{\"team\":{\"allStarStatus\":\"N\",\"id\":668,\"name\":\"Toros de"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&gamePk=851499&hydrate=probablePitchers,venue,team&language=es",
+     "status": 200,
+     "bytes": 2852,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"totalItems\":1,\"totalEvents\":0,\"totalGames\":1,\"totalGamesInProgress\":0"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1.1/game/851499/feed/live?language=es",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "pitcher",
+      "probable"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"gamePk\":851499,\"link\":\"/api/v1.1/game/851499/feed/live\",\"metaData\":{\""
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851499/playByPlay?language=es",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "lanzador",
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"allPlays\":[{\"result\":{\"type\":\"atBat\",\"event\":\"Elevado de Out\",\"eventT"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=R",
+     "status": 200,
+     "bytes": 192419,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=P",
+     "status": 200,
+     "bytes": 373,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=W",
+     "status": 200,
+     "bytes": 372,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=P",
+     "status": 200,
+     "bytes": 372,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=W",
+     "status": 200,
+     "bytes": 373,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=L",
+     "status": 200,
+     "bytes": 372,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"hitt"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=R",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&leagueId=131&season=2026&limit=10000&offset=0&playerPool=ALL&sportId=1&gameType=L",
+     "status": 200,
+     "bytes": 373,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"stats\":[{\"type\":{\"displayName\":\"season\"},\"group\":{\"displayName\":\"pitc"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/game/851499/winProbability",
+     "status": 200,
+     "bytes": 200000,
+     "kw": [
+      "pitcher"
+     ],
+     "head": "[{\"result\":{\"type\":\"atBat\",\"event\":\"Flyout\",\"eventType\":\"field_out\",\"description\":\"Juan Brito flies out to center fielder Noelvi Marte.\",\"rbi\":0,\"awayScore\":0,\"homeScore\":0,\"isOut\":true},\"about\":{\"atBatIndex\":0,\"halfInning\":\"top\",\"isTopInning\":true,\""
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/people?personIds=665856,621034,554238",
+     "status": 200,
+     "bytes": 2993,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"people\":[{\"id\":665856,\"fullName\":\"Jair Camargo\",\"link\":\"/api/v1/peopl"
+    },
+    {
+     "url": "https://statsapi.mlb.com/api/v1/people?personIds=682877,682927,692366,667803,672882,694211,650391,672463,695230,682622,671277,542303,678362,691277,702331",
+     "status": 200,
+     "bytes": 14440,
+     "kw": [],
+     "head": "{\"copyright\":\"Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt\",\"people\":[{\"id\":682877,\"fullName\":\"Juan Brito\",\"link\":\"/api/v1/people/"
+    }
+   ],
+   "rendered_kw": [],
+   "rendered": "Home\nNoticias\nCalendario\nPosiciones\nDraft\nRoster\nLidom Shop\nESTADÍSTICAS\nÚltimas noticias\nSECCIONES\nNoticias\nEstadísticas\n  Posiciones\n  Resultados\n  Calendario\n  Equipos\n  Comparador\nRoster\nDraft\nVideos\nLidom Shop\nContacto\n\n© Copyright 2026. LIDOM.\n\nEstadio Quisqueya Juan Marichal, Santo Domingo, República Dominicana.\n\nTeléfono: (809) 563-5085\n\nEstadísticas\nPosiciones\nResultados\nCalendario\nEquipos\nComparador\n\nLIDOM\n\n|\nRESULTADOS\nLIDOM · TEMPORADA REGULAR\n03 DIC 2026\nTOR\n(14-23)\n10\nFINAL\n11\nGIG\n(19-18)\n\t1\t2\t3\t4\t5\t6\t7\t8\t9\tC\tH\tE\nTOR\t0\t0\t0\t0\t1\t1\t7\t0\t1\t10\t12\t3\nGIG\t0\t0\t6\t0\t0\t2\t0\t0\t3\t11\t18\t0\nG:\nAnderson Pilar1-1\nP:\nJoe Record0-2\nEstadio Julian Javier\nBAJA DEL 9° INNING\nGilberto Jimenez vs. \nPhillips Valdez\nZurdo · 0-1\n1\n2\nRESULTADOGilberto Jimenez pega doble (2) con línea a jardinero derecho Ronny Simon. Luis García Jr. anota Marcell Ozuna a 3ra.\nBox Score\nPlay-by-Play\nGameday\nDescargar\nJugadores destacados\nAnderson Pilar\nRécord 1-1\nGANADOR\nJoe Record\nRécord 0-2\nPERDEDOR\nToros del Este\nBateo\nJUGADOR\tVB\tC\tH\tCI\tBB\tP\tPRO\tOBP\tOPS\nJuan BritoSS-2B\t4\t1\t1\t0\t1\t1\t.272\t.398\t.767\nRonny SimonCF-RF\t5\t1\t3\t4\t0\t1\t.317\t.428\t.948\nFelix ReyesRF-LF\t4\t1\t0\t0\t1\t1\t.326\t.365\t.870\nOnil PerezC\t0\t0\t0\t0\t0\t0\t.200\t.200\t.433\nErnesto Martinez Jr.1B\t4\t1\t1\t1\t1\t1\t.308\t.375\t.837\nThayron LiranzoC\t4\t2\t3\t2\t0\t0\t.545\t.583\t1.765\nIsmael AlcantaraCF\t1\t1\t0\t0\t0\t1\t.278\t.381\t.881\nManuel Pena3B\t5\t0\t0\t0\t0\t2\t.226\t.250\t.508\nEloy JiménezDH\t5\t0\t2\t3\t0\t1\t.209\t.239\t.634\nEnmanuel Valdez2B\t3\t2\t1\t0\t1\t0\t.216\t.370\t.856\nRafael LantiguaSS\t1\t0\t0\t0",
+   "links": [
+    "https://lidom.com/estadisticas/calendario/",
+    "https://lidom.com/estadisticas/resultados/"
+   ]
+  }
+ }
+}
