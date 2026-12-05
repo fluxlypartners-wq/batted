@@ -1,0 +1,5 @@
+{
+  "sportIds": [17],
+  "days_ahead": 2,
+  "_note": "Wpisz sportId lig zimowych z raw/summary.json (probe_statsapi.py), np. [17]. Puste = brak zbierania."
+}
