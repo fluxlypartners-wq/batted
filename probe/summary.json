@@ -1,0 +1,146 @@
+{
+  "run_at": "2026-12-05T03:52:27.925056Z",
+  "sports": [
+    {
+      "id": 1,
+      "name": "Major League Baseball",
+      "code": "mlb"
+    },
+    {
+      "id": 11,
+      "name": "Triple-A",
+      "code": "aaa"
+    },
+    {
+      "id": 12,
+      "name": "Double-A",
+      "code": "aax"
+    },
+    {
+      "id": 13,
+      "name": "High-A",
+      "code": "afa"
+    },
+    {
+      "id": 14,
+      "name": "Single-A",
+      "code": "afx"
+    },
+    {
+      "id": 16,
+      "name": "Rookie",
+      "code": "rok"
+    },
+    {
+      "id": 17,
+      "name": "Winter Leagues",
+      "code": "win"
+    },
+    {
+      "id": 21,
+      "name": "Minor League Baseball",
+      "code": "min"
+    },
+    {
+      "id": 23,
+      "name": "Independent Leagues",
+      "code": "ind"
+    },
+    {
+      "id": 61,
+      "name": "Negro League Baseball",
+      "code": "nlb"
+    },
+    {
+      "id": 32,
+      "name": "Korean Baseball Organization",
+      "code": "kor"
+    },
+    {
+      "id": 31,
+      "name": "Nippon Professional Baseball",
+      "code": "jml"
+    },
+    {
+      "id": 51,
+      "name": "International Baseball",
+      "code": "int"
+    },
+    {
+      "id": 509,
+      "name": "International Baseball (18U)",
+      "code": "nae"
+    },
+    {
+      "id": 510,
+      "name": "International Baseball (16 and under)",
+      "code": "nas"
+    },
+    {
+      "id": 6005,
+      "name": "International Baseball (amateur)",
+      "code": "ame"
+    },
+    {
+      "id": 52,
+      "name": "Olympic Baseball",
+      "code": "oly"
+    },
+    {
+      "id": 22,
+      "name": "College Baseball",
+      "code": "bbc"
+    },
+    {
+      "id": 586,
+      "name": "High School Baseball",
+      "code": "hsb"
+    },
+    {
+      "id": 576,
+      "name": "Women's Professional Softball",
+      "code": "wps"
+    }
+  ],
+  "schedule_hits": [
+    {
+      "date": "2026-01-07",
+      "sportId": 17,
+      "sport_name": "Winter Leagues",
+      "games": 6,
+      "example": "Leones del Escogido @ Gigantes del Cibao",
+      "league_hint": {
+        "id": 131,
+        "name": "Liga de Beisbol Dominicano",
+        "link": "/api/v1/league/131"
+      },
+      "has_probable_pitcher": false,
+      "gamePk": 837041
+    },
+    {
+      "date": "2025-12-05",
+      "sportId": 17,
+      "sport_name": "Winter Leagues",
+      "games": 17,
+      "example": "Brisbane Bandits @ Adelaide Giants",
+      "league_hint": {
+        "id": 595,
+        "name": "Australian Baseball League",
+        "link": "/api/v1/league/595"
+      },
+      "has_probable_pitcher": false,
+      "gamePk": 825524
+    }
+  ],
+  "mlb_page_hints": [
+    {
+      "url": "https://www.mlb.com/ligas-invernales/scores/2026-01-07",
+      "found": []
+    },
+    {
+      "url": "https://www.mlb.com/ligas-invernales/schedule",
+      "found": []
+    }
+  ],
+  "errors": []
+}
