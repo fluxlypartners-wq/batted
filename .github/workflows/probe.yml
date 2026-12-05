@@ -1,0 +1,106 @@
+name: probe
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: probe
+        run: |
+          pip install requests
+          cat > probe.py <<'PYEOF'
+          import json, re, time, pathlib, datetime as dt
+          import requests
+
+          BASE = "https://statsapi.mlb.com/api/v1"
+          TEST_DATES = ["2026-01-07", "2025-12-05"]  # 07.01 - w wynikach mlb.com były mecze LCS
+          OUT = pathlib.Path("raw"); OUT.mkdir(exist_ok=True)
+          S = requests.Session()
+          S.headers["User-Agent"] = "baseball-research-probe/0.1"
+          summary = {"run_at": dt.datetime.utcnow().isoformat() + "Z", "sports": [], "schedule_hits": [], "mlb_page_hints": [], "errors": []}
+
+
+          def get(url, params=None, name=None):
+              try:
+                  r = S.get(url, params=params, timeout=20)
+                  if name:
+                      (OUT / f"{name}.json").write_text(r.text, encoding="utf-8")
+                  time.sleep(0.4)
+                  return r
+              except Exception as e:
+                  summary["errors"].append({"url": url, "error": str(e)})
+                  return None
+
+
+          # 1) lista sportów (sportId -> nazwa)
+          r = get(f"{BASE}/sports", name="sports")
+          known = {}
+          if r is not None and r.ok:
+              for s in r.json().get("sports", []):
+                  known[s["id"]] = s.get("name")
+                  summary["sports"].append({"id": s["id"], "name": s.get("name"), "code": s.get("code")})
+          print(f"/sports: {len(known)} pozycji")
+
+          # 2) lista lig
+          get(f"{BASE}/leagues", name="leagues_all")
+
+          # 3) brute force: schedule dla sportId 1..90 w dniach testowych
+          ids = sorted(set(list(known.keys()) + list(range(1, 91))))
+          for d in TEST_DATES:
+              for sid in ids:
+                  r = get(f"{BASE}/schedule",
+                          params={"sportId": sid, "date": d, "hydrate": "probablePitcher,team,venue"})
+                  if r is None or not r.ok:
+                      continue
+                  j = r.json()
+                  n = j.get("totalGames", 0)
+                  if n:
+                      g = j["dates"][0]["games"][0]
+                      hit = {
+                          "date": d, "sportId": sid, "sport_name": known.get(sid),
+                          "games": n,
+                          "example": f'{g["teams"]["away"]["team"].get("name")} @ {g["teams"]["home"]["team"].get("name")}',
+                          "league_hint": g["teams"]["home"]["team"].get("league", {}),
+                          "has_probable_pitcher": bool(g["teams"]["home"].get("probablePitcher") or g["teams"]["away"].get("probablePitcher")),
+                          "gamePk": g.get("gamePk"),
+                      }
+                      summary["schedule_hits"].append(hit)
+                      print(hit)
+
+          # 4) podpowiedzi z samej strony mlb.com (skąd strona bierze dane)
+          for url in ["https://www.mlb.com/ligas-invernales/scores/2026-01-07",
+                      "https://www.mlb.com/ligas-invernales/schedule"]:
+              r = get(url)
+              if r is not None and r.ok:
+                  found = set(re.findall(r"(?:statsapi|bdfed|gd)[\w\.\-/]*\.mlb\.com[^\"'\s<>]*|sportId[=\":\s]+\d+|leagueId[=\":\s]+\d+", r.text))
+                  summary["mlb_page_hints"].append({"url": url, "found": sorted(found)[:40]})
+
+          # 5) jeśli znaleziono gamePk, pobierz boxscore + feed dla jednego meczu per sportId
+          seen = set()
+          for h in summary["schedule_hits"]:
+              if h["sportId"] in seen or not h["gamePk"]:
+                  continue
+              seen.add(h["sportId"])
+              pk = h["gamePk"]
+              get(f"https://statsapi.mlb.com/api/v1/game/{pk}/boxscore", name=f"box_{h['sportId']}_{pk}")
+              get(f"https://statsapi.mlb.com/api/v1.1/game/{pk}/feed/live", name=f"feed_{h['sportId']}_{pk}")
+
+          (OUT / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+          print("\nGotowe. Wklej raw/summary.json do czatu.")
+          PYEOF
+          python probe.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: raw
+          path: raw/
+      - run: |
+          mkdir -p probe && cp raw/summary.json probe/summary.json
+          git config user.name probe
+          git config user.email bot@users.noreply.github.com
+          git add probe/summary.json
+          git commit -m "probe summary" && git push || true
