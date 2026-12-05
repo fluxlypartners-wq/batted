@@ -1,0 +1,256 @@
+{
+ "run_at": "2026-12-05T17:10:38.511857+00:00",
+ "upcoming": [
+  {
+   "pk": 869934,
+   "league": 135,
+   "mins_to_start": 169,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 869955,
+   "league": 135,
+   "mins_to_start": 289,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 869923,
+   "league": 135,
+   "mins_to_start": 289,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 850344,
+   "league": 132,
+   "mins_to_start": 409,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 869925,
+   "league": 135,
+   "mins_to_start": 409,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 874113,
+   "league": 133,
+   "mins_to_start": 430,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 850342,
+   "league": 132,
+   "mins_to_start": 469,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 850348,
+   "league": 132,
+   "mins_to_start": 469,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 850345,
+   "league": 132,
+   "mins_to_start": 479,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 851288,
+   "league": 595,
+   "mins_to_start": 499,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 850340,
+   "league": 132,
+   "mins_to_start": 529,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 851230,
+   "league": 595,
+   "mins_to_start": 529,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 869932,
+   "league": 135,
+   "mins_to_start": 1429,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 869922,
+   "league": 135,
+   "mins_to_start": 1669,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 869924,
+   "league": 135,
+   "mins_to_start": 1669,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 850341,
+   "league": 132,
+   "mins_to_start": 1789,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 850343,
+   "league": 132,
+   "mins_to_start": 1789,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 869937,
+   "league": 135,
+   "mins_to_start": 1789,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 850338,
+   "league": 132,
+   "mins_to_start": 1849,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 850337,
+   "league": 132,
+   "mins_to_start": 1849,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 850350,
+   "league": 132,
+   "mins_to_start": 1859,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  },
+  {
+   "pk": 850336,
+   "league": 132,
+   "mins_to_start": 1999,
+   "status": "Scheduled",
+   "probable_pitchers": [],
+   "home_batting_order": 0,
+   "away_batting_order": 0,
+   "http": null
+  }
+ ],
+ "asia": {
+  "31": {
+   "leagues": [
+    {
+     "id": 545,
+     "name": "Central League",
+     "state": "offseason"
+    },
+    {
+     "id": 546,
+     "name": "Pacific League",
+     "state": "offseason"
+    }
+   ],
+   "games_jun10_20_2025": 0,
+   "games_jun10_20_2026": 0,
+   "teams_2025": 0
+  },
+  "32": {
+   "leagues": [
+    {
+     "id": 161,
+     "name": "Korean Baseball Organization",
+     "state": "offseason"
+    }
+   ],
+   "games_jun10_20_2025": 0,
+   "games_jun10_20_2026": 0,
+   "teams_2025": 0
+  }
+ }
+}
