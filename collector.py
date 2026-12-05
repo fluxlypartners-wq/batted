@@ -14,7 +14,7 @@ for sid in cfg["sportIds"]:
     try:
         r = requests.get(url, timeout=20, params={
             "sportId": sid, "startDate": start.isoformat(), "endDate": end.isoformat(),
-            "hydrate": "probablePitcher,team,venue,lineups,linescore"})
+            "hydrate": "probablePitcher,probablePitchers,team,venue,lineups,linescore"})
         r.raise_for_status()
         for day in r.json().get("dates", []):
             for g in day["games"]:
@@ -43,21 +43,23 @@ for sid in cfg["sportIds"]:
         errors.append({"sportId": sid, "error": str(e), "at": now.isoformat()})
     time.sleep(0.5)
 
-# starterzy z oficjalnego dostawcy statystyk lig (statsapi ich nie podaje)
-try:
-    from scrape_lvbp import fetch as lvbp
-    extra = lvbp()
-except Exception as e:
-    extra = {}
-    errors.append({"sportId": "LVBP starterzy", "error": str(e), "at": now.isoformat()})
+# starterzy i kursy z oficjalnych API lig (statsapi ich nie podaje); łączymy po gamePk
+import importlib
+extra = {}
+for mod_name in ("scrape_lvbp", "scrape_lmp", "scrape_lidom"):
+    try:
+        for pk, x in importlib.import_module(mod_name).fetch().items():
+            if "source_created_at" in x:
+                x["pitcher_source_updated"] = x.pop("source_created_at")
+            extra.setdefault(pk, {}).update({k: v for k, v in x.items() if v not in (None, "")})
+    except Exception as e:
+        errors.append({"sportId": mod_name, "error": str(e), "at": now.isoformat()})
 for g in games:
-    x = extra.get(g["gamePk"])
-    if x:
-        for k in ("home_pitcher", "away_pitcher"):
-            g[k] = g[k] or x.get(k)
-        g["home_pitcher_id"], g["away_pitcher_id"] = x["home_pitcher_id"], x["away_pitcher_id"]
-        g["weather"], g["pitcher_source"] = x["weather"], x["pitcher_source"]
-        g["pitcher_source_updated"] = x["source_created_at"]
+    for k, v in extra.get(g["gamePk"], {}).items():
+        if k in ("home_pitcher", "away_pitcher"):
+            g[k] = g[k] or v
+        else:
+            g[k] = v
 
 # przełożony mecz wraca w terminarzu z tym samym gamePk: nie wolno go anulować
 live = {g["gamePk"] for g in games if g["state"] != "Final"}
