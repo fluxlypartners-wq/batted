@@ -43,6 +43,26 @@ for sid in cfg["sportIds"]:
         errors.append({"sportId": sid, "error": str(e), "at": now.isoformat()})
     time.sleep(0.5)
 
+# starterzy z oficjalnego dostawcy statystyk lig (statsapi ich nie podaje)
+try:
+    from scrape_lvbp import fetch as lvbp
+    extra = lvbp()
+except Exception as e:
+    extra = {}
+    errors.append({"sportId": "LVBP starterzy", "error": str(e), "at": now.isoformat()})
+for g in games:
+    x = extra.get(g["gamePk"])
+    if x:
+        for k in ("home_pitcher", "away_pitcher"):
+            g[k] = g[k] or x.get(k)
+        g["home_pitcher_id"], g["away_pitcher_id"] = x["home_pitcher_id"], x["away_pitcher_id"]
+        g["weather"], g["pitcher_source"] = x["weather"], x["pitcher_source"]
+        g["pitcher_source_updated"] = x["source_created_at"]
+
+# przełożony mecz wraca w terminarzu z tym samym gamePk: nie wolno go anulować
+live = {g["gamePk"] for g in games if g["state"] != "Final"}
+results = {k: v for k, v in results.items() if not (v["void"] and int(k) in live)}
+
 payload = {"fetched_at": now.isoformat(), "sportIds": cfg["sportIds"],
            "games": games, "errors": errors}
 d = pathlib.Path("docs/data"); (d / "snapshots").mkdir(parents=True, exist_ok=True)
@@ -52,5 +72,7 @@ txt = json.dumps(payload, ensure_ascii=False)
 rp = d / "results.json"
 old = json.loads(rp.read_text(encoding="utf-8")) if rp.exists() else {}
 old.update(results)
+for pk in live:
+    old.pop(str(pk), None) if old.get(str(pk), {}).get("void") else None
 rp.write_text(json.dumps(old, ensure_ascii=False), encoding="utf-8")
 print(f"{len(games)} meczów, {len(errors)} błędów")
