@@ -1,0 +1,176 @@
+{
+ "https://stats.lvbp.com/calendario.php": {
+  "calls": [
+   {
+    "url": "https://stats.lvbp.com/resources/views/schedule.php",
+    "status": 200,
+    "ct": "text/html; charset=UTF-8",
+    "bytes": 15902,
+    "kw": [],
+    "head": "<div class=\"container\">\n    <div class=\"row justify-content-md-center g-0 text-center\">\n        <div class=\"col-2 col-sm-1\">\n            <span class=\"schedule-calendar-link\" date=\"2026-12-04\">\n                <svg xmlns=\"http://www.w3.org/2000/svg\" w"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4BKKQWJE5L&gtm=45je6c21h1v9196964093za208zd9196964093xf1&_p=1796494839319&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1262182563.1796494839&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.",
+    "status": 204,
+    "ct": "text/plain",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   }
+  ],
+  "rendered_kw": [],
+  "rendered": "NOTICIAS \nRESULTADOS\nCALENDARIO\nPOSICIONES\nESTADÍSTICAS \nEQUIPOS \nVer en vivo \nCALENDARIO\nDiciembre 5 - 6, 2026\nSábado 5 de diciembre\n Navegantes @  Tiburones\n4:00 PM\nPREVIA\nEstadio Universitario\n Bravos @  Tigres\n6:00 PM\nPREVIA\nEstadio José Pérez Colmenares\n Cardenales @  Águilas\n6:00 PM\nPREVIA\nEstadio Luis Aparicio\n Caribes @  Leones\n8:00 PM\nPREVIA\nEstadio Monumental Simón Bolívar\nDomingo 6 de diciembre\n Bravos @  Tiburones\n1:00 PM\nEstadio Universitario\n Cardenales @  Águilas\n5:00 PM\nEstadio Luis Aparicio\n Caribes @  Leones\n5:00 PM\nEstadio Monumental Simón Bolívar\n Navegantes @  Tigres\n7:00 PM\nEstadio José Pérez Colmenares\nEstadísticas por TuJonrón.com\nINFORMACIÓN DE LA LIGA\nDirectorio\nPresidentes de la Liga\nPalmarés\nCondiciones de Campeonato\nCódigo de Ética\nPrograma Antidopaje\nCondiciones Técnicas\nReglamento del Reloj\nWinter League Agreement\nContácto\nALIADOS\nCOPYRIGHT © 2024 LIGA VENEZOLANA DE BÉISBOL PROFESIONAL | RIF. J-00771804-6"
+ },
+ "https://stats.lvbp.com/resultados.php": {
+  "calls": [
+   {
+    "url": "https://stats.lvbp.com/resources/views/scores.php",
+    "status": 200,
+    "ct": "text/html; charset=UTF-8",
+    "bytes": 11195,
+    "kw": [
+     "lanzador",
+     "probable"
+    ],
+    "head": "\n<div class=\"container\">\n    <div class=\"row justify-content-md-center g-0 text-center\">\n        <div class=\"col-2 col-sm-1\">\n            <span class=\"schedule-calendar-link\" date=\"2026-12-04\">\n                <svg xmlns=\"http://www.w3.org/2000/svg\" "
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4BKKQWJE5L&gtm=45je6c21v9196964093za208zd9196964093xf1&_p=1796494844171&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=551976967.1796494844&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0",
+    "status": 204,
+    "ct": "text/plain",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   }
+  ],
+  "rendered_kw": [
+   "lanzador",
+   "probable"
+  ],
+  "rendered": "NOTICIAS \nRESULTADOS\nCALENDARIO\nPOSICIONES\nESTADÍSTICAS \nEQUIPOS \nVer en vivo \nRESULTADOS\n5 de diciembre 2026\nSábado 5\nCalendario\n\tR\tH\tE\nNavegantes\t0\t0\t0\nTiburones\t0\t0\t0\nLanzadores Probables\nRicardo Sánchez\nN/D\nPREVIA\nCalendario\n\tR\tH\tE\nBravos\t0\t0\t0\nTigres\t0\t0\t0\nLanzadores Probables\nLuis Escobar\nRichard Gallardo\nPREVIA\nCalendario\n\tR\tH\tE\nCardenales\t0\t0\t0\nÁguilas\t0\t0\t0\nLanzadores Probables\nJose Atencio\nGiussepe Velasquez\nPREVIA\nCalendario\n\tR\tH\tE\nCaribes\t0\t0\t0\nLeones\t0\t0\t0\nLanzadores Probables\nAngel Cuenca\nN/D\nPREVIA\nEstadísticas por TuJonrón.com\nINFORMACIÓN DE LA LIGA\nDirectorio\nPresidentes de la Liga\nPalmarés\nCondiciones de Campeonato\nCódigo de Ética\nPrograma Antidopaje\nCondiciones Técnicas\nReglamento del Reloj\nWinter League Agreement\nContácto\nALIADOS\nCOPYRIGHT © 2024 LIGA VENEZOLANA DE BÉISBOL PROFESIONAL | RIF. J-00771804-6"
+ },
+ "https://tujonron.com/calendario": {
+  "calls": [
+   {
+    "url": "https://tujonron.com/live/scoreboard.json",
+    "status": 200,
+    "ct": "application/json",
+    "bytes": 9187,
+    "kw": [
+     "pitcher",
+     "probable"
+    ],
+    "head": "{\"status\":true,\"copyright\":\"\\u00a9 2026 TuJonr\\u00f3n.com\",\"info\":{\"league_name\":\"Liga Venezolana de B\\u00e9isbol Profesional\",\"season_id\":2026,\"season_name\":\"2026-2027\",\"records\":4,\"created_at\":\"2026-12-05 14:20:30\"},\"games\":[{\"game_pk\":869934,\"game"
+   },
+   {
+    "url": "https://analytics.google.com/g/collect?v=2&tid=G-81C80VW46J&gtm=45je6c21v9126219217za208zd9126219217xf1&_p=1796494849038&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAACAC&cid=2086938407.1796494849&frm=0&ibt=1&ir=1&ngs=1&pscdl=noapi&rcb=19&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6",
+    "status": 204,
+    "ct": "text/plain",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   },
+   {
+    "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXnL2Pa3WXgU8f2pYtyGzKqqCkX5b64hdUDKFW72l5vm_CtTlCUGe6fGpo3dONDPFnfTbDqG2EJyblyCYpSBha0xNTxFzBLUqdD6ZPscfk99qB0EghysrF4W1oXKFv9zJ9gxfOa7Q==",
+    "status": 204,
+    "ct": "text/html; charset=utf-8",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   },
+   {
+    "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXnL2Pa3WXgU8f2pYtyGzKqqCkX5b64hdUDKFW72l5vm_CtTlCUGe6fGpo3dONDPFnfTbDqG2EJyblyCYpSBha0xNTxFzBLUqdD6ZPscfk99qB0EghysrF4W1oXKFv9zJ9gxfOa7Q==",
+    "status": 204,
+    "ct": "text/html; charset=utf-8",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   },
+   {
+    "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXnL2Pa3WXgU8f2pYtyGzKqqCkX5b64hdUDKFW72l5vm_CtTlCUGe6fGpo3dONDPFnfTbDqG2EJyblyCYpSBha0xNTxFzBLUqdD6ZPscfk99qB0EghysrF4W1oXKFv9zJ9gxfOa7Q==",
+    "status": 204,
+    "ct": "text/html; charset=utf-8",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   },
+   {
+    "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXmaIK2r0r4CpNDxQ8QUoiGSLeGvY25E8dtqhZO0KVGMlalvYvZ7qs-cL_Zp2AAe1LRiN_gmC-H70HpAyTl-sXJuE14UrNrpQvlEmi9jteBzNCyNSNKeRRpDclUwxK9Tw02V2ux_A==",
+    "status": 204,
+    "ct": "text/html; charset=utf-8",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   },
+   {
+    "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261203&st=env&sjk=8899664973208098",
+    "status": 200,
+    "ct": "application/json; charset=UTF-8",
+    "bytes": 18830,
+    "kw": [],
+    "head": "{\"sodar_query_id\":\"AVYUa97QJMLAnboPttfz8A0\",\"injector_basename\":\"sodar2\",\"bg_hash_basename\":\"K0Ii7EH-4XBCmEIqIbqHzl3Oq-HcBGwOSRpWYN98qAc\",\"bg_binary\":\"UtkEkGm9/xXzkASTuAoXDXNm6hVNbdYFzyr+wTDGIhkdE9glrcYy8j8LaPywHV0PukGz7uUIMkherw8HEJqHmZNtYPsf19FUo8D"
+   },
+   {
+    "url": "https://pagead2.googlesyndication.com/pagead/ping?e=1",
+    "status": 204,
+    "ct": "image/gif",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   },
+   {
+    "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXnL2Pa3WXgU8f2pYtyGzKqqCkX5b64hdUDKFW72l5vm_CtTlCUGe6fGpo3dONDPFnfTbDqG2EJyblyCYpSBha0xNTxFzBLUqdD6ZPscfk99qB0EghysrF4W1oXKFv9zJ9gxfOa7Q==",
+    "status": 204,
+    "ct": "text/html; charset=utf-8",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   },
+   {
+    "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXnL2Pa3WXgU8f2pYtyGzKqqCkX5b64hdUDKFW72l5vm_CtTlCUGe6fGpo3dONDPFnfTbDqG2EJyblyCYpSBha0xNTxFzBLUqdD6ZPscfk99qB0EghysrF4W1oXKFv9zJ9gxfOa7Q==",
+    "status": 204,
+    "ct": "text/html; charset=utf-8",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   },
+   {
+    "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXnL2Pa3WXgU8f2pYtyGzKqqCkX5b64hdUDKFW72l5vm_CtTlCUGe6fGpo3dONDPFnfTbDqG2EJyblyCYpSBha0xNTxFzBLUqdD6ZPscfk99qB0EghysrF4W1oXKFv9zJ9gxfOa7Q==",
+    "status": 204,
+    "ct": "text/html; charset=utf-8",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   },
+   {
+    "url": "https://fundingchoicesmessages.google.com/el/AGSKWxU3gq6CPzYSfBiOguw2nKPaFFbZylqEpPJ9oga5lFeXftYGepXz3sJeS14jVxOmPLZE6kyDFXNCvcc3Cp-3Vc7YXlPD8PYXjImJNwnK2jcp9pWy5_O0-nkyb-dn3sYeNHEOpQ2sSw==",
+    "status": 204,
+    "ct": "text/html; charset=utf-8",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   },
+   {
+    "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXnL2Pa3WXgU8f2pYtyGzKqqCkX5b64hdUDKFW72l5vm_CtTlCUGe6fGpo3dONDPFnfTbDqG2EJyblyCYpSBha0xNTxFzBLUqdD6ZPscfk99qB0EghysrF4W1oXKFv9zJ9gxfOa7Q==",
+    "status": 204,
+    "ct": "text/html; charset=utf-8",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   },
+   {
+    "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXnL2Pa3WXgU8f2pYtyGzKqqCkX5b64hdUDKFW72l5vm_CtTlCUGe6fGpo3dONDPFnfTbDqG2EJyblyCYpSBha0xNTxFzBLUqdD6ZPscfk99qB0EghysrF4W1oXKFv9zJ9gxfOa7Q==",
+    "status": 204,
+    "ct": "text/html; charset=utf-8",
+    "bytes": 0,
+    "kw": [],
+    "head": ""
+   }
+  ],
+  "rendered_kw": [
+   "abridor",
+   "probable"
+  ],
+  "rendered": "Noticias\nPosiciones\nResultados\nCalendario\nRosters\nEstadísticas\nRécords\nEquipos\nJugadores\nPalmarés\nEstadios\nÁrbitros\n\nLVBP\n\nCalendario\n\nCalendario de la LVBP 2026-2027, semana a semana: rivales, horarios, abridores, estadios y resultados de cada juego.\n\nCALENDARIO\nRESULTADOS\n←\nSEMANA ANTERIOR\n\n30 de noviembre – 6 de diciembre de 2026\n\nSEMANA SIGUIENTE\n→\nLUN\n30\n—\nSin juegos\nMAR\n1\n—\nSin juegos\nMIÉ\n2\n2 juegos\nJUE\n3\n5 juegos\nVIE\n4\n4 juegos\nSÁB\n5\n4 juegos\nDOM\n6\n4 juegos\nMIÉRCOLES 2 DE DICIEMBRE\n· 2 juegos\nFINAL\nNavegantes\n4\nLeones\n6\n\nG: Norwith Gudiño\nP: Jesus Tinoco\n\nEstadio Monumental Simón Bolívar\n\nBOX SCORE\n→\nFINAL\nCardenales\n8\nTigres\n4\n\nG: Gustavo Rodriguez\nP: Jose Gonzalez\n\nEstadio José Pérez Colmenares\n\nBOX SCORE\n→\n\nPUBLICIDAD\n\nVer más\nBeisbol\nElegir bates\nVer calendarios\njuego\nJuego\njuegos\nExplorar Juegos\nPases deportivos\nPrensa deportiva\nBalones de fútbol\nJUEVES 3 DE DICIEMBRE\n· 5 juegos\nFINAL\nJUEGO 1\nCaribes\n5\nCardenales\n8\n\nG: Edwin Escobar\nP: Yilber Díaz\n\nEstadio Antonio Herrera Gutiérrez\n\nBOX SCORE\n→\nFINAL\nBravos\n5\nNavegantes\n9\n\nG: Cristofer Gomez\nP: Cristian Alvarado\n\nEstadio José Bernardo Pérez\n\nBOX SCORE\n→\nFINAL\nTigres\n2\nTiburones\n8\n\nG: Jorge Alcala\nP: Ronnie Williams\n\nEstadio Universitario\n\nBOX SCORE\n→\nFINAL\nÁguilas\n5\nLeones\n1\n\nG: Pedro Da Costa Lemos\nP: Wilkel Hernandez\n\nEstadio Monumental Simón Bolívar\n\nBOX SCORE\n→\nFINAL\nJUEGO 2\nCaribes\n2\nCardenales\n4\n\nG: Gustavo Rodriguez\nP: Moises Diaz\nS: Scott Engler\n\nEstadio Antonio Herrera Gutiérrez\n\nBOX SCORE\n→\nVIERNES 4 DE DICIEMBRE\n· 4 juegos\nFINAL\nÁguilas\n5\nLeones\n11\n\nG: Wikelman González\nP: Andry Lara\n\nEstadio Monumental Simón Bolívar\n\nBOX SCORE\n→\nFINAL\nTiburones\n0\nTigres\n9\n\nG: Richard Gallardo\nP: Henry Centeno\n\nEstadio José Pérez Colmenares\n\nBOX SCORE\n→\nFINAL\nCaribes\n5\nCardenales\n11\n\nG: Brett Garcia\nP: Cristian Hernandez\n\nEstadio Antonio Herrera Gutiérrez\n\nBOX SCORE\n→\nFINAL\nBravos\n7\nNavegantes\n8\n\nG: Raffi Vizcaíno\nP: Jorge Garcia\nS: Felipe Vázquez\n\nEstadio José Bernardo Pérez\n\nBOX SCORE\n→\nSÁBADO 5 DE DICIEMBRE\nHOY\n· 4 juegos\n4:00 PM VE\nNavegantes\nTiburones\n\nABRIDORES PROBABLES\n\nRicardo Sánchez vs. Por anunciar\n\nEstadio Universitario\n\n24 °C\n·\nLluvia irregular en las cercanías\n·\n30 % de lluvia\n\nTV\nByM Sport\nBeisbol Play\n\nPREVIA\n→\n6:00 PM VE\nBravos\nTigres\n\nABRIDORES PROBABLES\n\nLuis Escobar vs. Richard Gallardo\n\nEstadio José Pérez Colmenares\n\n26 °C\n·\nCubierto\n·\n15 % de lluvia\n\nTV\nTeleven\nBeisbol Play\n\nPREVIA\n→\n6:00 PM VE\nCardenales\nÁguilas\n\nABRIDORES PROBABLES\n\nJose Atencio vs. Giussepe Velasquez\n\nEstadi"
+ }
+}
