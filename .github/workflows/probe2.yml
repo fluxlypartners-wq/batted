@@ -1,0 +1,75 @@
+name: probe2
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: probe2
+        run: |
+          pip install requests
+          cat > probe2.py <<'PYEOF'
+          import json, time, pathlib, datetime as dt, requests
+          B = "https://statsapi.mlb.com/api/v1"
+          S = requests.Session(); S.headers["User-Agent"] = "baseball-probe2/0.1"
+          H = "probablePitcher,team,venue,lineups,linescore"
+
+          def get(u, p=None):
+              try:
+                  r = S.get(u, params=p, timeout=30); time.sleep(0.4)
+                  return r.json() if r.ok else {"_http": r.status_code}
+              except Exception as e:
+                  return {"_err": str(e)}
+
+          def feed(pk):
+              j = get(f"https://statsapi.mlb.com/api/v1.1/game/{pk}/feed/live")
+              ap = (j.get("liveData", {}).get("plays") or {}).get("allPlays", [])
+              ev = [e for p in ap for e in p.get("playEvents", [])]
+              pe = [e for e in ev if e.get("isPitch")]
+              return {"gamePk": pk, "plays": len(ap), "pitches": len(pe),
+                      "pitch_speed": sum(1 for e in pe if (e.get("pitchData") or {}).get("startSpeed")),
+                      "pitch_type": sum(1 for e in pe if (e.get("details") or {}).get("type")),
+                      "hit_data": sum(1 for e in ev if e.get("hitData")), "err": j.get("_http") or j.get("_err")}
+
+          def scan(sid, d, bucket):
+              j = get(B + "/schedule", {"sportId": sid, "date": d, "hydrate": H})
+              for dd in j.get("dates", []):
+                  for g in dd["games"]:
+                      lg = g["teams"]["home"]["team"].get("league") or {}
+                      k = f'{sid}|{lg.get("id")}|{lg.get("name")}'
+                      b = bucket.setdefault(k, {"games": 0, "both_pitchers": 0, "lineups": 0, "final": 0, "upcoming": 0, "final_pk": None, "dates": []})
+                      b["games"] += 1
+                      tm = g["teams"]
+                      b["both_pitchers"] += bool(tm["home"].get("probablePitcher") and tm["away"].get("probablePitcher"))
+                      b["lineups"] += bool(g.get("lineups"))
+                      fin = g["status"]["abstractGameState"] == "Final" and not g["status"]["detailedState"].startswith(("Post", "Canc"))
+                      b["final"] += fin; b["upcoming"] += g["status"]["abstractGameState"] == "Preview"
+                      if fin and not b["final_pk"]: b["final_pk"] = g["gamePk"]
+                      if d not in b["dates"]: b["dates"].append(d)
+
+          today = dt.datetime.utcnow().date()
+          res = {"run_at": dt.datetime.utcnow().isoformat() + "Z", "winter_leagues_list": [], "buckets": {}, "feeds": {}}
+          for l in get(B + "/leagues", {"sportId": 17}).get("leagues", []):
+              res["winter_leagues_list"].append({"id": l.get("id"), "name": l.get("name"), "seasonState": l.get("seasonState")})
+          for off in range(-3, 4):
+              scan(17, (today + dt.timedelta(days=off)).isoformat(), res["buckets"])
+          for sid, d in [(31, "2026-06-16"), (31, "2026-07-15"), (32, "2026-06-16"), (32, "2026-07-15"), (1, "2026-07-15")]:
+              scan(sid, d, res["buckets"])
+          for k, b in res["buckets"].items():
+              if b["final_pk"]: res["feeds"][k] = feed(b["final_pk"])
+          pathlib.Path("raw2").mkdir(exist_ok=True)
+          pathlib.Path("raw2/summary2.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+          print(json.dumps(res, ensure_ascii=False, indent=1))
+          PYEOF
+          python probe2.py
+      - run: |
+          mkdir -p probe && cp raw2/summary2.json probe/summary2.json
+          git config user.name probe
+          git config user.email bot@users.noreply.github.com
+          git add probe/summary2.json
+          git commit -m "probe2 summary" && git push || true
