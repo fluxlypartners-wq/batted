@@ -1,0 +1,71 @@
+name: probe3
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: probe3
+        run: |
+          pip install requests
+          cat > probe3.py <<'PYEOF'
+          import json, time, pathlib, datetime as dt, requests
+          B = "https://statsapi.mlb.com/api/v1"
+          S = requests.Session(); S.headers["User-Agent"] = "baseball-probe3/0.1"
+
+          def get(u, p=None):
+              try:
+                  r = S.get(u, params=p, timeout=30); time.sleep(0.4)
+                  return r.json() if r.ok else {"_http": r.status_code}
+              except Exception as e:
+                  return {"_err": str(e)}
+
+          now = dt.datetime.now(dt.timezone.utc)
+          res = {"run_at": now.isoformat(), "upcoming": [], "asia": {}}
+          games = []
+          for off in (0, 1):
+              d = (now.date() + dt.timedelta(days=off)).isoformat()
+              j = get(B + "/schedule", {"sportId": 17, "date": d, "hydrate": "team"})
+              for dd in j.get("dates", []):
+                  for g in dd["games"]:
+                      if g["status"]["abstractGameState"] == "Preview":
+                          games.append(g)
+          games.sort(key=lambda g: g["gameDate"])
+          for g in games[:30]:
+              pk = g["gamePk"]
+              f = get(f"https://statsapi.mlb.com/api/v1.1/game/{pk}/feed/live")
+              gd = f.get("gameData", {}) or {}
+              bs = ((f.get("liveData") or {}).get("boxscore") or {}).get("teams", {})
+              st = dt.datetime.fromisoformat(g["gameDate"].replace("Z", "+00:00"))
+              res["upcoming"].append({
+                  "pk": pk, "league": (g["teams"]["home"]["team"].get("league") or {}).get("id"),
+                  "mins_to_start": round((st - now).total_seconds() / 60),
+                  "status": (gd.get("status") or {}).get("detailedState"),
+                  "probable_pitchers": sorted((gd.get("probablePitchers") or {}).keys()),
+                  "home_batting_order": len((bs.get("home") or {}).get("battingOrder", [])),
+                  "away_batting_order": len((bs.get("away") or {}).get("battingOrder", [])),
+                  "http": f.get("_http") or f.get("_err")})
+          for sid in (31, 32):
+              a = {"leagues": [{"id": l.get("id"), "name": l.get("name"), "state": l.get("seasonState")}
+                               for l in get(B + "/leagues", {"sportId": sid}).get("leagues", [])]}
+              for y in (2025, 2026):
+                  j = get(B + "/schedule", {"sportId": sid, "startDate": f"{y}-06-10", "endDate": f"{y}-06-20"})
+                  a[f"games_jun10_20_{y}"] = j.get("totalGames", j)
+              a["teams_2025"] = len(get(B + "/teams", {"sportId": sid, "season": 2025}).get("teams", []))
+              res["asia"][str(sid)] = a
+          pathlib.Path("raw3").mkdir(exist_ok=True)
+          pathlib.Path("raw3/summary3.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+          print(json.dumps(res, ensure_ascii=False, indent=1))
+          PYEOF
+          python probe3.py
+      - run: |
+          mkdir -p probe && cp raw3/summary3.json probe/summary3.json
+          git config user.name probe
+          git config user.email bot@users.noreply.github.com
+          git add probe/summary3.json
+          git commit -m "probe3 summary" && git push || true
