@@ -1,0 +1,175 @@
+{
+ "run_at": "2026-12-05T17:05:06.256347Z",
+ "winter_leagues_list": [
+  {
+   "id": 119,
+   "name": "Arizona Fall League",
+   "seasonState": "offseason"
+  },
+  {
+   "id": 132,
+   "name": "Liga Mexicana del Pacifico",
+   "seasonState": "inseason"
+  },
+  {
+   "id": 135,
+   "name": "Liga Venezuela Beisbol Profesional",
+   "seasonState": "inseason"
+  },
+  {
+   "id": 133,
+   "name": "Liga de Beisbol Profesional Roberto Clemente",
+   "seasonState": "inseason"
+  },
+  {
+   "id": 131,
+   "name": "Liga de Beisbol Dominicano",
+   "seasonState": "inseason"
+  },
+  {
+   "id": 595,
+   "name": "Australian Baseball League",
+   "seasonState": "inseason"
+  },
+  {
+   "id": 405,
+   "name": "Hawaii Winter Baseball",
+   "seasonState": "offseason"
+  },
+  {
+   "id": 162,
+   "name": "Caribbean Series",
+   "seasonState": "preseason"
+  },
+  {
+   "id": 516,
+   "name": "Winter Leagues",
+   "seasonState": "offseason"
+  }
+ ],
+ "buckets": {
+  "17|135|Liga Venezuela Beisbol Profesional": {
+   "games": 23,
+   "both_pitchers": 0,
+   "lineups": 11,
+   "final": 11,
+   "upcoming": 12,
+   "final_pk": 869950,
+   "dates": [
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08"
+   ]
+  },
+  "17|131|Liga de Beisbol Dominicano": {
+   "games": 12,
+   "both_pitchers": 0,
+   "lineups": 6,
+   "final": 6,
+   "upcoming": 6,
+   "final_pk": 851479,
+   "dates": [
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-07",
+    "2026-12-08"
+   ]
+  },
+  "17|133|Liga de Beisbol Profesional Roberto Clemente": {
+   "games": 12,
+   "both_pitchers": 0,
+   "lineups": 3,
+   "final": 3,
+   "upcoming": 7,
+   "final_pk": 872059,
+   "dates": [
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-05",
+    "2026-12-07",
+    "2026-12-08"
+   ]
+  },
+  "17|132|Liga Mexicana del Pacifico": {
+   "games": 32,
+   "both_pitchers": 0,
+   "lineups": 15,
+   "final": 15,
+   "upcoming": 16,
+   "final_pk": 850366,
+   "dates": [
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-08"
+   ]
+  },
+  "17|595|Australian Baseball League": {
+   "games": 8,
+   "both_pitchers": 0,
+   "lineups": 6,
+   "final": 6,
+   "upcoming": 2,
+   "final_pk": 851229,
+   "dates": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+   ]
+  }
+ },
+ "feeds": {
+  "17|135|Liga Venezuela Beisbol Profesional": {
+   "gamePk": 869950,
+   "plays": 80,
+   "pitches": 346,
+   "pitch_speed": 0,
+   "pitch_type": 0,
+   "hit_data": 50,
+   "err": null
+  },
+  "17|131|Liga de Beisbol Dominicano": {
+   "gamePk": 851479,
+   "plays": 82,
+   "pitches": 299,
+   "pitch_speed": 299,
+   "pitch_type": 299,
+   "hit_data": 55,
+   "err": null
+  },
+  "17|133|Liga de Beisbol Profesional Roberto Clemente": {
+   "gamePk": 872059,
+   "plays": 72,
+   "pitches": 128,
+   "pitch_speed": 0,
+   "pitch_type": 0,
+   "hit_data": 45,
+   "err": null
+  },
+  "17|132|Liga Mexicana del Pacifico": {
+   "gamePk": 850366,
+   "plays": 75,
+   "pitches": 261,
+   "pitch_speed": 0,
+   "pitch_type": 0,
+   "hit_data": 57,
+   "err": null
+  },
+  "17|595|Australian Baseball League": {
+   "gamePk": 851229,
+   "plays": 83,
+   "pitches": 304,
+   "pitch_speed": 0,
+   "pitch_type": 0,
+   "hit_data": 65,
+   "err": null
+  }
+ }
+}
