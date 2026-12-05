@@ -1,0 +1,55 @@
+name: probe-lvbp
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: probe-lvbp
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+          cat > probe5.py <<'PYEOF'
+          import json, re, pathlib
+          from playwright.sync_api import sync_playwright
+          URLS = ["https://stats.lvbp.com/calendario.php", "https://stats.lvbp.com/resultados.php", "https://tujonron.com/calendario"]
+          KW = re.compile(r"lanzador|pitcher|probable|abridor|starter", re.I)
+          res = {}
+          with sync_playwright() as p:
+              b = p.chromium.launch()
+              for u in URLS:
+                  pg = b.new_page(); calls = []
+                  def on(r, calls=calls):
+                      try:
+                          ct = r.headers.get("content-type", "")
+                          if r.request.resource_type in ("xhr", "fetch") or "json" in ct:
+                              body = r.text()[:200000] if r.status == 200 else ""
+                              calls.append({"url": r.url[:300], "status": r.status, "ct": ct, "bytes": len(body),
+                                            "kw": sorted(set(m.lower() for m in KW.findall(body))), "head": body[:250]})
+                      except Exception as e:
+                          calls.append({"url": r.url[:200], "err": str(e)[:100]})
+                  pg.on("response", on)
+                  try:
+                      pg.goto(u, wait_until="networkidle", timeout=45000); pg.wait_for_timeout(4000)
+                  except Exception as e:
+                      calls.append({"goto_err": str(e)[:200]})
+                  t = pg.inner_text("body")
+                  res[u] = {"calls": calls, "rendered_kw": sorted(set(m.lower() for m in KW.findall(t))), "rendered": t[:2500]}
+                  pg.close()
+              b.close()
+          pathlib.Path("raw5").mkdir(exist_ok=True)
+          pathlib.Path("raw5/summary5.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+          print(json.dumps(res, ensure_ascii=False, indent=1)[:5000])
+          PYEOF
+          python probe5.py
+      - run: |
+          mkdir -p probe && cp raw5/summary5.json probe/lvbp.json
+          git config user.name probe
+          git config user.email bot@users.noreply.github.com
+          git add probe/lvbp.json
+          git commit -m "probe lvbp" && git push || true
