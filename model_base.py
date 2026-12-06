@@ -172,7 +172,7 @@ for lid, (name, lname) in LEAGUES.items():
         R, tab, out = run(games, starts, K, H, c)
         no_sp = metrics(run(games, starts, K, H, 0)[2][split:])
         test, base = metrics(out[split:]), metrics(baseline_pairs(games)[split:])
-        ok = test["n"] >= 40 and test["logloss"] < base["logloss"] - 0.005
+        ok = test["n"] >= 60 and test["logloss"] < base["logloss"] - 0.01
         home_rate = (sum(1 for g in games if g["hs"] > g["as"]) + 1) / (n + 2)
         leagues[name] = {"status": "ok" if ok else "brak_przewagi_nad_srednia", "games": n, "params": pr,
                          "starts_coverage": round(cover, 2), "test": test, "test_bez_startera": no_sp, "baseline": base,
@@ -189,7 +189,7 @@ for lid, (name, lname) in LEAGUES.items():
             e = {"league": name, "start_utc": g["start_utc"], "away": g["away"], "home": g["home"], "p_home": round(p, 3),
                  "p_away": round(1 - p, 3), "fair_home": round(1 / p, 2), "fair_away": round(1 / (1 - p), 2),
                  "model_status": leagues[name]["status"], "pitchers_used": bool(adj),
-                 "starter_adj_elo": round(adj, 1)}
+                 "starter_adj_elo": round(adj, 1), "p_base": round(home_rate, 3)}
             if c and hp and ap:
                 e["sp_era_shrunk"] = {"home": round(tab.era(hp), 2), "away": round(tab.era(ap), 2)}
             preds[str(g["gamePk"])] = e
