@@ -2,7 +2,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bankroll</title>
 <style>
-:root{--bg:#0d0d0f;--card:#17171a;--line:#2a2a2f;--tx:#f2f2f2;--mut:#8d8d95;--red:#d7263d;--ok:#3ecf8e;--warn:#e9b44c}
+:root{--bg:#000;--card:#101010;--line:#2b2b2b;--tx:#fff;--mut:#8a8a8a;--red:#fff;--ok:#fff;--warn:#9a9a9a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
 header{padding:16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
 h1{font-size:18px;margin:0}h1 b{color:var(--red)}a{color:var(--red)}.mut{color:var(--mut);font-size:13px}
@@ -10,9 +10,11 @@ main{max-width:900px;margin:0 auto;padding:12px}
 .c{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px}
 .k{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.k div{background:var(--bg);border-radius:8px;padding:8px}.k b{display:block;font-size:18px}
 input,select,button{width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:9px;font:inherit;margin-top:6px}
-button{background:var(--red);border:0;font-weight:600}button.s{background:var(--bg);border:1px solid var(--line);width:auto;padding:5px 9px;margin:6px 6px 0 0;font-weight:400}
-.r{display:grid;grid-template-columns:1fr 1fr;gap:8px}.w{color:var(--ok)}.l{color:var(--red)}.o{color:var(--warn)}
-</style></head><body>
+button{background:var(--tx);color:var(--bg);border:0;font-weight:600}button.s{background:var(--bg);color:var(--tx);border:1px solid var(--line);width:auto;padding:5px 9px;margin:6px 6px 0 0;font-weight:400}
+.r{display:grid;grid-template-columns:1fr 1fr;gap:8px}.w{color:var(--tx)}.l{color:var(--mut)}.o{color:var(--warn)}
+</style><script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script>try{var tg=window.Telegram&&Telegram.WebApp;if(tg){tg.ready();tg.expand();tg.setHeaderColor("#000000");tg.setBackgroundColor("#000000")}}catch(e){}</script>
+</head><body>
 <header><h1>Bankroll <b>Tracker</b></h1><a href="index.html">← Mecze</a></header>
 <main>
 <div class="c k"><div>Bankroll<b id="bk">–</b></div><div>Zysk/strata<b id="pl">–</b></div><div>ROI (rozliczone)<b id="roi">–</b></div><div>W / P / L / otwarte<b id="wl">–</b></div></div>
@@ -25,12 +27,29 @@ button{background:var(--red);border:0;font-weight:600}button.s{background:var(--
 <button id="add">Dodaj zakład</button><div class="mut" id="msg"></div></div>
 <div id="list"></div>
 <div class="c"><button class="s" id="ex">Eksport JSON</button><button class="s" id="im">Import JSON</button>
-<div class="mut">Zakłady są zapisane w tej przeglądarce (localStorage). Zrób eksport jako kopię; inne urządzenie = osobna lista.</div></div>
+<div class="mut" id="stnote"></div></div>
 </main>
 <script>
 const $=id=>document.getElementById(id),K="bk_v1";let G=[],R={};
-let S=JSON.parse(localStorage.getItem(K)||'{"start":0,"bets":[]}');
-const save=()=>localStorage.setItem(K,JSON.stringify(S));
+let S={"start":0,"bets":[]},migrate=false;
+const TG=window.Telegram&&Telegram.WebApp&&Telegram.WebApp.initData?Telegram.WebApp:null;
+const CS=TG&&TG.CloudStorage&&TG.isVersionAtLeast&&TG.isVersionAtLeast("6.9")?TG.CloudStorage:null;
+const cget=k=>new Promise((res,rej)=>CS.getItem(k,(e,v)=>e?rej(e):res(v)));
+const cset=(k,v)=>new Promise((res,rej)=>CS.setItem(k,v,(e,ok)=>e?rej(e):res(ok)));
+const local=()=>JSON.parse(localStorage.getItem(K)||'{"start":0,"bets":[]}');
+async function loadState(){
+ if(CS){const n=parseInt(await cget("bk_n")||"0");
+  if(n>0){let t="";for(let i=0;i<n;i++)t+=await cget("bk_"+i);return JSON.parse(t)}
+  const l=local();if(l.bets.length||l.start)migrate=true;return l}
+ return local()}
+async function cloudSave(){
+ const t=JSON.stringify(S),parts=[];for(let i=0;i<t.length;i+=3500)parts.push(t.slice(i,i+3500));
+ const old=parseInt(await cget("bk_n")||"0");
+ for(let i=0;i<parts.length;i++)await cset("bk_"+i,parts[i]);
+ await cset("bk_n",String(parts.length));
+ if(old>parts.length){const ks=[];for(let i=parts.length;i<old;i++)ks.push("bk_"+i);CS.removeItems(ks,()=>{})}}
+let q=Promise.resolve();
+const save=()=>{localStorage.setItem(K,JSON.stringify(S));if(CS)q=q.then(cloudSave).catch(()=>{$("msg").textContent="Nie udało się zapisać w chmurze Telegrama (zapis lokalny działa)."})};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const f=n=>(n<0?"−":"")+Math.abs(n).toFixed(2);
 function settle(b,r){
@@ -74,7 +93,9 @@ $("add").onclick=()=>{const g=G[$("g").selectedIndex],m=$("m").value,od=+$("od")
  S.bets.push({id:Date.now(),pk:g.gamePk,home:g.home,away:g.away,start:g.start_utc,m,sel:$("sel").value,ln,od,sk});save();$("od").value=$("sk").value="";draw();};
 $("ex").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:"application/json"}));a.download="bankroll.json";a.click()};
 $("im").onclick=()=>{const t=prompt("Wklej JSON z eksportu (nadpisze obecne dane):");if(!t)return;try{const j=JSON.parse(t);if(!Array.isArray(j.bets))throw 0;S=j;save();draw()}catch{alert("Nieprawidłowy JSON")}};
-(async()=>{try{const[a,b]=await Promise.all([fetch("data/latest.json?"+Date.now()).then(r=>r.json()),fetch("data/results.json?"+Date.now()).then(r=>r.ok?r.json():{})]);
+(async()=>{try{S=await loadState();if(migrate)save()}catch(e){$("msg").textContent="Nie udało się wczytać chmury Telegrama, użyto danych lokalnych.";S=local()}
+ $("stnote").textContent=CS?"Zakłady są zapisane w chmurze Telegrama (synchronizacja między urządzeniami) i lokalnie. Przy dwóch urządzeniach wygrywa ostatni zapis. Rób eksport jako kopię.":"Zakłady są zapisane w tej przeglądarce (localStorage). Zrób eksport jako kopię; inne urządzenie = osobna lista.";
+ try{const[a,b]=await Promise.all([fetch("data/latest.json?"+Date.now()).then(r=>r.json()),fetch("data/results.json?"+Date.now()).then(r=>r.ok?r.json():{})]);
  R=b;G=a.games.filter(g=>g.state!=="Final").sort((x,y)=>x.start_utc.localeCompare(y.start_utc));
  $("g").innerHTML=G.map(g=>`<option>${esc(g.away)} @ ${esc(g.home)} · ${new Date(g.start_utc).toLocaleString("pl-PL",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})}</option>`).join("")}catch{$("msg").textContent="Brak danych o meczach (collector jeszcze nie działał)."}
  selOpts();draw();})();
