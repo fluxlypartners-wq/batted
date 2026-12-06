@@ -25,11 +25,12 @@ select,button{background:var(--card);color:var(--tx);border:1px solid var(--line
 <p class="mut">Dane: statsapi.mlb.com, migawki co ~30 min. „Brak” = źródło nie podało wartości, nie zero. Model i kursy: faza 2 (jeszcze nie wdrożone).</p>
 </main>
 <script>
-const $=id=>document.getElementById(id);let D=null;
+const $=id=>document.getElementById(id);let D=null,P={};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 async function load(){
  try{const r=await fetch("data/latest.json?"+Date.now());if(!r.ok)throw new Error(r.status);D=await r.json();}
  catch(e){$("out").innerHTML='<div class="empty">Brak pliku danych. Uruchom collector.</div>';$("upd").textContent="brak danych";return}
+ try{const pr=await fetch("data/predictions.json?"+Date.now());if(pr.ok)P=(await pr.json()).predictions||{}}catch(e){}
  const age=Math.round((Date.now()-new Date(D.fetched_at))/60000);
  $("upd").textContent="aktualizacja: "+new Date(D.fetched_at).toLocaleString("pl-PL")+" ("+age+" min temu)";
  const ls=[...new Set(D.games.map(g=>g.league||"sportId "+g.sportId))];
@@ -43,12 +44,15 @@ function draw(){
  let h=(D.errors||[]).map(e=>`<div class="g err">Błąd źródła (sportId ${esc(e.sportId)}): ${esc(e.error)}</div>`).join("");
  if(!gs.length)h+=`<div class="empty">${D.sportIds.length?"Brak meczów w zakresie.":"Nie skonfigurowano lig (config.json → sportIds)."}</div>`;
  h+=gs.map(g=>{const t=new Date(g.start_utc).toLocaleString("pl-PL",{weekday:"short",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
- const pc=p=>p?esc(p):'<span class="no">brak</span>';
+ const pc=(p,e)=>p?esc(p)+(e!=null?` <span class="mut">ERA ${e}</span>`:""):'<span class="no">brak</span>';
  return `<div class="g"><div class="t"><span>${esc(g.away)} @ ${esc(g.home)}</span><span class="mut">${t}</span></div>
- <div class="p"><span>${pc(g.away_pitcher)}</span><span class="mut">starterzy</span><span>${pc(g.home_pitcher)}</span></div>
+ <div class="p"><span>${pc(g.away_pitcher,g.away_pitcher_era)}</span><span class="mut">starterzy</span><span>${pc(g.home_pitcher,g.home_pitcher_era)}</span></div>
  <span class="tag">${esc(g.league||"sportId "+g.sportId)}</span><span class="tag">${esc(g.status)}</span>
  <span class="tag ${g.lineups_posted?"ok":"no"}">${g.lineups_posted?"skład potwierdzony":"skład niepotwierdzony"}</span>
- ${g.venue?`<span class="tag">${esc(g.venue)}</span>`:""}</div>`}).join("");
+ ${g.venue?`<span class="tag">${esc(g.venue)}</span>`:""}
+ ${g.weather?`<span class="tag">${g.weather.kind==="observed"?"pogoda teraz":"prognoza"}: ${esc(g.weather.temp_c)}°C, wiatr ${esc(g.weather.wind_kph)} km/h (${esc(g.weather.wind_field)}), opady ${esc(g.weather.chance_of_rain)}%</span>`:""}
+ ${P[g.gamePk]?`<span class="tag ok">Model bazowy (bez startera): ${Math.round(P[g.gamePk].p_away*100)}% / ${Math.round(P[g.gamePk].p_home*100)}%${P[g.gamePk].model_status!=="ok"?" · brak przewagi nad średnią":""}</span>`:""}
+ ${g.odds?`<span class="tag">${esc(g.odds.book)} (linia ligi): ${esc(g.odds.away)} / ${esc(g.odds.home)}</span>`:""}</div>`}).join("");
  $("out").innerHTML=h;}
 $("lg").onchange=$("st").onchange=draw;$("rf").onclick=load;load();
 </script></body></html>
