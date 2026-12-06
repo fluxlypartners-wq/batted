@@ -2,7 +2,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Baseball Intel</title>
 <style>
-:root{--bg:#0d0d0f;--card:#17171a;--line:#2a2a2f;--tx:#f2f2f2;--mut:#8d8d95;--red:#d7263d;--ok:#3ecf8e;--warn:#e9b44c}
+:root{--bg:#000;--card:#101010;--line:#2b2b2b;--tx:#fff;--mut:#8a8a8a;--red:#fff;--ok:#fff;--warn:#9a9a9a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
 header{padding:16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
 h1{font-size:18px;margin:0}h1 b{color:var(--red)}.mut{color:var(--mut);font-size:13px}
@@ -13,9 +13,11 @@ select,button{background:var(--card);color:var(--tx);border:1px solid var(--line
 .t{display:flex;justify-content:space-between;gap:8px;font-weight:600}
 .p{display:flex;justify-content:space-between;margin-top:6px;font-size:14px}
 .tag{font-size:12px;padding:2px 7px;border-radius:99px;border:1px solid var(--line);margin-right:6px;display:inline-block;margin-top:8px}
-.ok{color:var(--ok)}.no{color:var(--warn)}.err{border-color:var(--red);color:var(--red)}
+.ok{color:var(--ok)}.no{color:var(--warn)}.tag.ok{border-color:#fff}.err{border-color:var(--red);color:var(--red)}
 .empty{padding:24px;text-align:center;color:var(--mut)}
-</style></head><body>
+</style><script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script>try{var tg=window.Telegram&&Telegram.WebApp;if(tg){tg.ready();tg.expand();tg.setHeaderColor("#000000");tg.setBackgroundColor("#000000")}}catch(e){}</script>
+</head><body>
 <header><h1>Baseball <b>Intel</b></h1><a href="tracker.html" style="color:var(--red)">Bankroll</a> <a href="track.html" style="color:var(--red)">Track record</a><div class="mut" id="upd">ładowanie…</div></header>
 <main>
 <div class="bar"><select id="lg"><option value="">Wszystkie ligi</option></select>
