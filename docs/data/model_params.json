@@ -1,1 +1,1 @@
-{"LIDOM": {"K": 3, "H": 30, "c": 0, "tuned_n": 111, "prelim": false}, "LMP": {"K": 3, "H": 60, "c": 0, "tuned_n": 224, "prelim": true}, "LVBP": {"K": 3, "H": 30, "c": 30, "tuned_n": 163, "prelim": false}}
+{"LIDOM": {"K": 3, "H": 30, "c": 0, "tuned_n": 111, "prelim": false}, "LMP": {"K": 3, "H": 60, "c": 0, "tuned_n": 224, "prelim": false}, "LVBP": {"K": 3, "H": 30, "c": 30, "tuned_n": 163, "prelim": false}}
