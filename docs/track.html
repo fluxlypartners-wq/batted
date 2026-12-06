@@ -1,0 +1,25 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Track record</title>
+<style>
+:root{--bg:#0d0d0f;--card:#17171a;--line:#2a2a2f;--tx:#f2f2f2;--mut:#8d8d95;--red:#d7263d;--ok:#3ecf8e;--warn:#e9b44c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+header{padding:16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+h1{font-size:18px;margin:0}h1 b{color:var(--red)}a{color:var(--red)}.mut{color:var(--mut);font-size:13px}
+main{max-width:900px;margin:0 auto;padding:12px}.c{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px}
+.k{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.k div{background:var(--bg);border-radius:8px;padding:8px}.k b{display:block;font-size:18px}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 4px;border-bottom:1px solid var(--line);text-align:left}.w{color:var(--ok)}.l{color:var(--red)}.o{color:var(--warn)}
+</style></head><body>
+<header><h1>Track <b>record</b></h1><a href="index.html">← Mecze</a></header>
+<main><div class="c" id="top">ładowanie…</div><div class="c" id="lg"></div><div class="c" id="rc"></div>
+<p class="mut" id="nt"></p></main>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const f=(x,d=4)=>x==null?"–":Number(x).toFixed(d);
+(async()=>{let T;try{T=await (await fetch("data/track_record.json?"+Date.now())).json()}catch(e){$("top").textContent="Brak danych (evaluate_log jeszcze nie działał).";return}
+const r=T.razem;$("nt").textContent=T.uwaga;
+if(!r.n){$("top").innerHTML="Brak rozliczonych prognoz. Otwarte: "+T.otwarte+". Pierwszy wpis w dzienniku: "+esc(T.pierwszy_wpis||"–");return}
+const verdict=r.blad_standardowy&&Math.abs(r.przewaga_logloss)>2*r.blad_standardowy&&r.n>=100?(r.przewaga_logloss>0?"przewaga potwierdzona statystycznie":"model gorszy od średniej"):"brak dowodu przewagi (za mało meczów lub szum)";
+$("top").innerHTML=`<div class="k"><div>Rozliczone mecze<b>${r.n}</b></div><div>Otwarte<b>${T.otwarte}</b></div><div>Logloss model / średnia<b>${f(r.model.logloss)} / ${f(r.baseline.logloss)}</b></div><div>Przewaga ±2 bł. std.<b class="${r.przewaga_logloss>0?"w":"l"}">${f(r.przewaga_logloss)} ± ${f(2*(r.blad_standardowy||0))}</b></div><div>Trafność model / średnia<b>${f(r.model.accuracy*100,1)}% / ${f(r.baseline.accuracy*100,1)}%</b></div><div>Wniosek<b class="o" style="font-size:14px">${verdict}</b></div></div>`;
+$("lg").innerHTML="<b>Ligi</b><table><tr><th>Liga</th><th>n</th><th>Logloss M / Ś</th><th>Przewaga</th></tr>"+Object.entries(T.ligi).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${v.n}</td><td>${f(v.model?.logloss)} / ${f(v.baseline?.logloss)}</td><td>${f(v.przewaga_logloss)}</td></tr>`).join("")+"</table>";
+$("rc").innerHTML="<b>Ostatnie rozliczone</b><table><tr><th>Mecz</th><th>P(dom.)</th><th>Wynik</th></tr>"+T.ostatnie.map(x=>`<tr><td>${esc(x.away)} @ ${esc(x.home)}<br><span class="mut">${new Date(x.start_utc).toLocaleDateString("pl-PL")} · ${esc(x.league)}</span></td><td>${Math.round(x.p*100)}%</td><td class="${(x.p>0.5)===!!x.y?"w":"l"}">${x.y?"gospodarz":"gość"}</td></tr>`).join("")+"</table>"})();
+</script></body></html>
