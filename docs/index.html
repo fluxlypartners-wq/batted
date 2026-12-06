@@ -51,7 +51,7 @@ function draw(){
  <span class="tag ${g.lineups_posted?"ok":"no"}">${g.lineups_posted?"skład potwierdzony":"skład niepotwierdzony"}</span>
  ${g.venue?`<span class="tag">${esc(g.venue)}</span>`:""}
  ${g.weather?`<span class="tag">${g.weather.kind==="observed"?"pogoda teraz":"prognoza"}: ${esc(g.weather.temp_c)}°C, wiatr ${esc(g.weather.wind_kph)} km/h (${esc(g.weather.wind_field)}), opady ${esc(g.weather.chance_of_rain)}%</span>`:""}
- ${P[g.gamePk]?`<span class="tag ok">Model bazowy (bez startera): ${Math.round(P[g.gamePk].p_away*100)}% / ${Math.round(P[g.gamePk].p_home*100)}%${P[g.gamePk].model_status!=="ok"?" · brak przewagi nad średnią":""}</span>`:""}
+ ${P[g.gamePk]?`<span class="tag ok">Model${P[g.gamePk].pitchers_used?" (ze starterami)":" (bez startera)"}: ${Math.round(P[g.gamePk].p_away*100)}% / ${Math.round(P[g.gamePk].p_home*100)}%${P[g.gamePk].model_status!=="ok"?" · brak przewagi nad średnią":""}</span>`:""}
  ${g.odds?`<span class="tag">${esc(g.odds.book)} (linia ligi): ${esc(g.odds.away)} / ${esc(g.odds.home)}</span>`:""}</div>`}).join("");
  $("out").innerHTML=h;}
 $("lg").onchange=$("st").onchange=draw;$("rf").onclick=load;load();
